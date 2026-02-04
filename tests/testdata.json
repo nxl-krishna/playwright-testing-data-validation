@@ -1,0 +1,25 @@
+{
+  "urls": {
+    "app": "https://demo.automationtesting.in",
+    "register": "https://demo.automationtesting.in/Register.html"
+  },
+  "register": {
+    "firstName": "John",
+    "lastName": "Doe",
+    "address": "123 Main Street, Bangalore",
+    "email": "john.doe@test.com",
+    "phone": "9876543210",
+    "gender": "Male",
+    "hobbies": ["Cricket", "Movies"],
+    "skill": "Java",
+    "country": "India",
+    "year": "1995",
+    "month": "January",
+    "day": "1",
+    "password": "Password123",
+    "confirmPassword": "Password123"
+  },
+  "alerts": {
+    "promptText": "John"
+  }
+}
